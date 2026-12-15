@@ -28,4 +28,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Preetilk24/Leetcode-Solution/tree/main/0013-roman-to-integer/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/Preetilk24/Leetcode-Solution/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
