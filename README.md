@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Preetilk24/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -28,8 +29,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Preetilk24/Leetcode-Solution/tree/main/0013-roman-to-integer/) | Easy |
+| [0014-longest-common-prefix](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/Preetilk24/Leetcode-Solution/tree/main/0175-combine-two-tables/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
