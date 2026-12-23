@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Preetilk24/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0027-remove-element](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0027-remove-element/) | Easy |
+| [0035-search-insert-position](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0066-plus-one/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -66,4 +67,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0035-search-insert-position/) | Easy |
 <!---LeetCode Topics End-->
