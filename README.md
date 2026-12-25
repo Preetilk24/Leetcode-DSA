@@ -19,6 +19,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Preetilk24/Leetcode-Solution/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
