@@ -10,6 +10,7 @@
 | [0035-search-insert-position](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0088-merge-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0136-single-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -95,4 +96,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0088-merge-sorted-array/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/Preetilk24/Leetcode-DSA/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->
